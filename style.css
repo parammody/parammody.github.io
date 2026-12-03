@@ -1,37 +1,136 @@
+
 body {
   margin: 0;
   background: white;
   color: #222;
-  font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Roboto",
+               "Segoe UI", "Helvetica Neue", "Lucida Grande",
+               Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
 }
+
+/* Page layout */
+
 .page {
   display: grid;
+  align-items: start;
   grid-template-columns: 205px minmax(0, 1fr);
   gap: 44px;
   max-width: 945px;
   margin: 55px auto 65px;
   padding: 0 24px;
 }
-.profile { font-size: 15px; line-height: 1.45; }
-h1 { font-size: 26px; font-weight: 600; margin: -5px 0 10px; }
-.profile p { margin: 0 0 14px; }
-.profile .email { overflow-wrap: anywhere; }
-.links { list-style: none; padding: 0; margin: 18px 0 0; }
-.links li { margin: 5px 0; }
-a { color: #194b81; text-decoration: underline; text-underline-offset: 2px; }
-a:hover { color: #8c332d; }
-a:focus-visible { outline: 2px solid #194b81; outline-offset: 3px; }
-main p { margin: 0 0 15px; }
-h2 { font-size: 21px; font-weight: 600; margin: 26px 0 12px; }
-.papers { padding-left: 21px; margin: 0; font-size: 15px; line-height: 1.45; }
-.papers li { margin-bottom: 13px; padding-left: 2px; }
-.paper-title { font-size: 15px; }
-.venue { font-style: italic; }
-.note { font-size: 14px; margin: 7px 0 0; }
+
+/* Profile */
+
+.profile {
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+h1 {
+  font-size: 26px;
+  font-weight: 600;
+  margin: -5px 0 10px;
+}
+
+.profile p {
+  margin: 0 0 14px;
+}
+
+.profile .email {
+  overflow-wrap: anywhere;
+}
+
+.links {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0 0;
+}
+
+.links li {
+  margin: 5px 0;
+}
+
+/* Links */
+
+a {
+  color: #194b81;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  color: #8c332d;
+}
+
+a:focus-visible {
+  outline: 2px solid #194b81;
+  outline-offset: 3px;
+}
+
+/* Main content */
+
+main p {
+  margin: 0 0 15px;
+}
+
+h2 {
+  font-size: 21px;
+  font-weight: 600;
+  margin: 26px 0 12px;
+}
+
+/* Publications */
+
+.papers {
+  padding-left: 21px;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.papers li {
+  margin-bottom: 13px;
+  padding-left: 2px;
+}
+
+.paper-title {
+  font-size: 15px;
+}
+
+.venue {
+  font-style: italic;
+}
+
+.note {
+  font-size: 14px;
+  margin: 7px 0 0;
+}
+
+/* Mobile layout */
+
 @media (max-width: 700px) {
-  .page { display: block; margin: 30px auto 45px; padding: 0 22px; max-width: 600px; }
-  .profile { margin-bottom: 26px; }
-  .links { display: flex; flex-wrap: wrap; gap: 0 16px; margin-top: 5px; }
-  .profile p { margin-bottom: 6px; }
-  body { font-size: 16px; }
+  .page {
+    display: block;
+    margin: 30px auto 45px;
+    padding: 0 22px;
+    max-width: 600px;
+  }
+
+  .profile {
+    margin-bottom: 26px;
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 16px;
+    margin-top: 5px;
+  }
+
+  .profile p {
+    margin-bottom: 6px;
+  }
 }
