@@ -1,66 +1,113 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Param Mody — mathematics undergraduate at UBC, interested in optimisation and the mathematical foundations of learning.">
   <title>Param Mody</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <main>
-    <header>
-      <h1>Param Mody</h1>
-      <p class="affiliation">Undergraduate student in Mathematics at the University of British Columbia</p>
-      <p class="contact"><a href="mailto:parammody@gmail.com">Email</a><span aria-hidden="true"> · </span><!-- Add an up-to-date CV here: <a href="cv.pdf">CV</a> · --><a href="https://scholar.google.ca/citations?user=wl-e694AAAAJ&amp;hl=en">Google Scholar</a><span aria-hidden="true"> · </span><a href="https://github.com/parammody">GitHub</a><span aria-hidden="true"> · </span><a href="https://ca.linkedin.com/in/param-mody-617960219">LinkedIn</a></p>
-    </header>
-    <section aria-labelledby="research">
-      <h2 id="research">Research</h2>
-      <p>I’m broadly interested in optimisation and the mathematical foundations of learning. I want to understand how training choices affect training dynamics and the representations a network learns. It is not always clear how far our theoretical understanding extends to practical training. For example, some infinite-width limits give rise to lazy learning, where training is effectively described by a fixed kernel. This potentially obscures the role of feature learning in practical networks. Which aspects of this theory are useful when the assumptions are relaxed? I’m interested in developing theory that improves our understanding of learning and helps us build more principled algorithms.</p>
-      <p>Previously, I’ve worked with <a href="https://www.cs.ubc.ca/~schmidtm/">Mark Schmidt</a> on optimisation and neural network training at large learning rates, and with <a href="https://personal.math.ubc.ca/~erobeva/">Elina Robeva</a> on the geometry and expressivity of neural networks. I’ve also worked with <a href="https://lrjconan.github.io/index.html">Renjie Liao</a> on learning distributions over permutations and with <a href="https://sites.google.com/view/gabrielcurrier/">Gabriel Currier</a> on Ramsey theory.</p>
-    </section>
-    <section aria-labelledby="publications">
-      <h2 id="publications">Selected publications</h2>
-      <article class="paper">
-        <h3><a href="https://www.opt-ml.org/papers/2026/paper76.pdf">An Update Noise Scale for Stateful Optimizers</a></h3>
-        <p class="authors"><strong>Param Mody</strong>, Mark Schmidt</p>
-        <p class="venue"><em>Optimization for Machine Learning Workshop (OPT), NeurIPS 2026</em> · Oral presentation</p>
-      </article>
-      <article class="paper">
-        <h3><a href="https://arxiv.org/abs/2610.23007">A Minimal ReLU Classifier on Non-Linearly Separable Data: Convergence and Implicit Bias at and beyond the Edge of Stability</a></h3>
-        <p class="authors">Quan Nguyen, Robin Yadav, <strong>Param Mody</strong>, Mark Schmidt</p>
-        <p class="venue"><em>Preprint, 2026</em></p>
-        <div class="related">
-          <p>Workshop version: <a href="https://www.opt-ml.org/papers/2026/paper150.pdf">Shallow ReLU Classifiers on Non-Linearly Separable Data: The Loss Landscape, Edge of Stability, and Beyond</a></p>
-          <p>Robin Yadav*, Quan Nguyen*, <strong>Param Mody</strong>, Mark Schmidt</p>
-          <p><em>OPT, NeurIPS 2026</em></p>
-        </div>
-      </article>
-      <article class="paper">
-        <h3><a href="https://www.opt-ml.org/papers/2026/paper21.pdf">Increasing-Batch AdGD under Glocal Smoothness</a></h3>
-        <p class="authors">Jun-Hyun Kim*, <strong>Param Mody*</strong>, Curtis Fox, Mark Schmidt</p>
-        <p class="venue"><em>OPT, NeurIPS 2026</em></p>
-      </article>
-      <p class="note">* Equal contribution.</p>
-    </section>
-    <section aria-labelledby="other">
-      <h2 id="other">Other work</h2>
-      <article class="paper">
-        <h3><a href="https://arxiv.org/abs/2607.17090">Expressivity of Shallow Neural Networks Over Finite Fields</a></h3>
-        <p class="authors">Maksym Zubkov, Carol Wu, Shiwei Yang, <strong>Param Mody</strong>, Yifei Chen</p>
-        <p class="venue"><em>Preprint, 2026</em></p>
-      </article>
-      <article class="paper">
-        <h3><a href="https://arxiv.org/abs/2606.17194">Improved bounds for lines and 1-separated sets in Euclidean Ramsey theory</a></h3>
-        <p class="authors">Gabriel Currier, <strong>Param Mody</strong>, Zehan Xie, Jiaming Zhang</p>
-        <p class="venue"><em>Preprint, 2026</em></p>
-      </article>
-    </section>
-    <section aria-labelledby="teaching">
-      <h2 id="teaching">Teaching</h2>
-      <p>I have been a teaching assistant at UBC, where I have taught two calculus courses and a cross-listed graduate machine learning theory course.</p>
-      <!-- Add individual course names, roles and terms once confirmed. -->
-    </section>
-  </main>
+<div class="page">
+
+<aside class="profile" aria-label="Contact information">
+  <h1>Param Mody</h1>
+  <p>Mathematics, UBC<br>Vancouver, Canada</p>
+
+  <p class="email">
+    <a href="mailto:parammody@gmail.com">parammody@gmail.com</a>
+  </p>
+
+  <ul class="links">
+    <li><a href="cv.pdf">CV</a></li>
+    <li><a href="https://scholar.google.ca/citations?user=wl-e694AAAAJ&amp;hl=en">Google Scholar</a></li>
+    <li><a href="https://github.com/PPm133/">GitHub</a></li>
+    <li><a href="https://ca.linkedin.com/in/param-mody-617960219">LinkedIn</a></li>
+  </ul>
+</aside>
+
+<main>
+
+<section aria-label="About">
+
+  <p>I am a final-year undergraduate at the University of British Columbia working with Professor <a href="https://www.cs.ubc.ca/~schmidtm/">Mark Schmidt</a> on optimisation and training dynamics. I’m broadly interested in the mathematical foundations of learning, particularly in how optimisation choices affect the dynamics and representations of neural networks. It is not always clear how far our theoretical understanding extends to practical training. I’m interested in developing theory that helps us better understand learning and build more principled algorithms.</p>
+
+  <p>Previously, I was fortunate to work with Professor <a href="https://personal.math.ubc.ca/~erobeva/">Elina Robeva</a> on the geometry and expressivity of neural networks, Professor <a href="https://lrjconan.github.io/index.html">Renjie Liao</a> at the Vector Institute on learning distributions over permutations, and Dr. <a href="https://sites.google.com/view/gabrielcurrier/">Gabriel Currier</a> on Ramsey theory.</p>
+
+  <p>I'm always happy to chat about research or explore new ideas together, so feel free to reach out!</p>
+
+</section>
+
+<section aria-labelledby="publications">
+
+<h2 id="publications">Publications</h2>
+
+<ul class="papers">
+
+  <li>
+    <div class="paper-title">
+      <a href="https://drive.google.com/file/d/1l6gOrR_wIL73_QXM0_9vQFUU-VrOYn76/view?usp=drive_link">An Update Noise Scale for Stateful Optimizers</a>
+    </div>
+    <div><strong>Param Mody</strong>, Mark Schmidt</div>
+    <div class="venue">OPT Workshop, NeurIPS 2026 (oral nomination)</div>
+  </li>
+
+  <li>
+    <div class="paper-title">
+      <a href="https://drive.google.com/file/d/1vdzXSf7zvqwVh1aMeAyaVAg07t_Zj17R/view?usp=drive_link">Increasing-Batch AdGD under Glocal Smoothness</a>
+    </div>
+    <div>Junhyun Kim*, <strong>Param Mody*</strong>, Curtis Fox, Mark Schmidt</div>
+    <div class="venue">OPT Workshop, NeurIPS 2026</div>
+  </li>
+
+  <li>
+    <div class="paper-title">
+      <a href="https://arxiv.org/abs/2610.23007">Shallow ReLU Classifiers on Non-Linearly Separable Data: The Loss Landscape, Edge of Stability, and Beyond</a>
+    </div>
+    <div>Quan Nguyen*, Robin Yadav*, <strong>Param Mody</strong>, Mark Schmidt</div>
+    <div class="venue">OPT Workshop, NeurIPS 2026; under review at AISTATS 2027</div>
+  </li>
+
+  <li>
+    <div class="paper-title">
+      <a href="https://arxiv.org/abs/2606.17194">Improved Bounds for Lines and 1-Separated Sets in Euclidean Ramsey Theory</a>
+    </div>
+    <div>Gabriel Currier*, <strong>Param Mody*</strong>, Zehan Xie*, Jiaming Zhang*</div>
+    <div class="venue">Preprint, 2026; under review at European Journal of Combinatorics</div>
+  </li>
+
+  <li>
+    <div class="paper-title">
+      <a href="https://arxiv.org/abs/2607.17090">Expressivity of Shallow Neural Networks Over Finite Fields</a>
+    </div>
+    <div>Maksym Zubkov, Carol Wu, Shiwei Yang, <strong>Param Mody</strong>, Yifei Chen</div>
+    <div class="venue">Preprint, 2026; submitted to Finite Fields and Their Applications</div>
+  </li>
+
+  <li>
+    <div class="paper-title">
+      <a href="https://www.opt-ml.org/papers/2025/paper54.pdf">A Non-Convex Method for Polynomial Manifold Learning</a>
+    </div>
+    <div><strong>Param Mody</strong>, Elina Robeva</div>
+    <div class="venue">OPT Workshop, NeurIPS 2025</div>
+  </li>
+
+  <li>
+    <div class="paper-title">
+      <a href="https://openreview.net/pdf?id=43cfYyiNiY">Geometry of Rank Constraints in Shallow Polynomial Neural Networks</a>
+    </div>
+    <div><strong>Param Mody</strong>, Maksym Zubkov</div>
+    <div class="venue">MOSS Workshop, ICML 2025</div>
+  </li>
+
+</ul>
+
+<p class="note">* Equal contribution.</p>
+
+</section>
+
+</main>
+</div>
 </body>
 </html>
